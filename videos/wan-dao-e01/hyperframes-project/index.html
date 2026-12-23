@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="landscape">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
+<title>萬道之爭 第一集 初臨</title>
+<script src="gsap.min.js"></script>
+<style>
+@font-face{font-family:Brush;src:url(data:font/woff2;base64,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) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:-30px;}
+.scene{position:absolute;inset:30px;overflow:hidden;background:#000}
+.scene.clear{background:transparent}
+#op{position:absolute;object-fit:cover}
+
+.kbw{position:absolute;inset:0;overflow:hidden}
+.kb{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:50% 40%}
+.flip{transform:scaleX(-1)}
+.tint,.fx,.vig,.rays{position:absolute;inset:0;pointer-events:none}
+.vig{background:radial-gradient(ellipse 75% 70% at 50% 48%,transparent 55%,rgba(0,0,0,.72) 100%)}
+.fx{mix-blend-mode:screen}
+.fx i{position:absolute;left:0;top:0;border-radius:50%;will-change:transform}
+.half{position:absolute;inset:0;overflow:hidden}
+.half.L{clip-path:polygon(0 0,54% 0,46% 100%,0 100%)}
+.half.R{clip-path:polygon(54% 0,100% 0,100% 100%,46% 100%)}
+.hi{position:absolute;top:0;width:1920px;height:1080px}
+.hi.L{left:-420px}.hi.R{left:420px}
+.seam{position:absolute;left:958px;top:-100px;width:6px;height:1300px;transform:rotate(4.2deg);background:#fff;box-shadow:0 0 30px 10px rgba(255,240,200,.8),0 0 120px 40px rgba(255,200,120,.5);mix-blend-mode:screen}
+.ch{position:absolute;width:118px;mix-blend-mode:screen;filter:drop-shadow(0 0 12px rgba(255,200,90,.95)) drop-shadow(0 0 30px rgba(255,170,40,.7))}
+.fa{position:absolute;width:240px;filter:drop-shadow(0 0 10px rgba(160,120,255,.9)) drop-shadow(0 0 40px rgba(120,60,255,.6))}
+.rays{background:repeating-conic-gradient(from 0deg at 50% 30%,rgba(255,200,90,.22) 0deg 4deg,transparent 4deg 15deg);mix-blend-mode:screen;-webkit-mask:radial-gradient(circle at 50% 30%,#000 0,transparent 65%);transform-origin:50% 30%}
+.rays.w{background:repeating-conic-gradient(from 0deg at 80% 30%,rgba(255,250,235,.22) 0deg 4deg,transparent 4deg 13deg);-webkit-mask:radial-gradient(circle at 80% 30%,#000 0,transparent 60%);transform-origin:80% 30%}
+.dome{position:absolute;left:1440px;top:540px;width:900px;height:1000px;margin:-500px 0 0 -450px;border-radius:50%;border:10px solid rgba(255,215,120,.95);box-shadow:0 0 40px 12px rgba(255,190,60,.9),inset 0 0 80px 20px rgba(255,190,60,.55);mix-blend-mode:screen}
+.cross{position:absolute;left:1500px;top:250px;mix-blend-mode:screen}
+.cross i{position:absolute;background:#fff;border-radius:6px;box-shadow:0 0 20px 6px #fff,0 0 70px 26px rgba(255,235,190,.9),0 0 160px 60px rgba(255,220,150,.5)}
+.cross .v{left:-9px;top:0;width:18px;height:560px}.cross .h{left:-150px;top:140px;width:300px;height:18px}
+.beam{position:absolute;top:516px;height:28px;width:980px;border-radius:14px;mix-blend-mode:screen}
+.beam.wb{left:0;transform-origin:0 50%;background:linear-gradient(90deg,transparent,#fff 60%,#fff);box-shadow:0 0 40px 14px rgba(255,245,220,.9)}
+.beam.rb{right:0;transform-origin:100% 50%;background:linear-gradient(270deg,transparent,#ff5a20 50%,#ffd0a0);box-shadow:0 0 40px 14px rgba(255,60,10,.9)}
+.pan{position:absolute;top:0;width:400px;height:1080px;overflow:hidden;clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
+.pan img{position:absolute;top:0;height:1080px;width:1920px}
+.pan b{position:absolute;right:20%;top:0;width:5px;height:1080px;transform:skewX(-8.4deg);transform-origin:0 100%;box-shadow:0 0 18px 4px currentColor}
+#ttl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px}
+#tt{font-family:Brush;font-size:300px;letter-spacing:30px;line-height:1;color:#ffe3a0;background:linear-gradient(180deg,#fff6d8 0%,#ffd27a 38%,#ff9a2a 70%,#e2540c 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 18px rgba(255,150,40,.95)) drop-shadow(0 0 60px rgba(255,90,10,.8))}
+#ep{width:520px}
+.sub{position:absolute;left:50%;top:985px;transform:translate(-50%,-50%);z-index:56}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:60;pointer-events:none}
+#black{position:absolute;inset:0;background:#000;opacity:0;z-index:70;pointer-events:none}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1920" data-height="1080">
+<div id="stage">
+<video id="op" src="assets/opening.mp4" muted playsinline class="clip full" data-start="0" data-duration="5.1" style="inset:30px;width:1920px;height:1080px;z-index:1"></video>
+<div id="s0" class="clip scene clear" data-start="0" data-duration="5.1" style="z-index:2"></div>
+<div id="s1" class="clip scene " data-start="5" data-duration="3.45" style="z-index:1"><div class="kbw"><img id="i1" class="kb" src="assets/zhuangzi.jpg"></div><div class="tint" id="t1" style="background:radial-gradient(60% 70% at 70% 30%,rgba(80,200,255,.35),transparent 70%)"></div><div class="fx" id="fx1"></div></div>
+<div id="s2" class="clip scene " data-start="8.4" data-duration="3.45" style="z-index:1"><div class="kbw"><img id="i2" class="kb" src="assets/confucius.jpg"></div><div class="tint" id="t2" style="background:radial-gradient(45% 60% at 55% 35%,rgba(255,190,80,.35),transparent 70%)"></div><img class="ch" id="c0" src="assets/ch0.png" style="left:1320px;top:150px"><img class="ch" id="c1" src="assets/ch1.png" style="left:1438px;top:190px"><img class="ch" id="c2" src="assets/ch2.png" style="left:1556px;top:150px"><img class="ch" id="c3" src="assets/ch3.png" style="left:1674px;top:190px"><img class="ch" id="c4" src="assets/ch4.png" style="left:1792px;top:150px"><div class="fx" id="fx2"></div></div>
+<div id="s3" class="clip scene " data-start="11.8" data-duration="3.25" style="z-index:1"><div class="half L"><img id="h3a" class="hi L" src="assets/confucius.jpg"></div><div class="half R"><img id="h3b" class="hi R" src="assets/zhuangzi_m.jpg"></div><div class="seam" id="m3"></div><div class="fx" id="fx3"></div></div>
+<div id="s4" class="clip scene " data-start="15" data-duration="3.45" style="z-index:1"><div class="kbw"><img id="i4" class="kb" src="assets/buddha.jpg"></div><div class="rays" id="r4"></div><div class="fx" id="fx4"></div></div>
+<div id="s5" class="clip scene " data-start="18.4" data-duration="3.45" style="z-index:1"><div class="kbw"><img id="i5" class="kb" src="assets/hanfei.jpg"></div><div class="tint" style="background:linear-gradient(180deg,rgba(40,20,70,.25),rgba(10,0,20,.45))"></div><img class="fa" id="f0" src="assets/fa0.png" style="left:1360px;top:90px"><img class="fa" id="f1" src="assets/fa1.png" style="left:1360px;top:390px"><img class="fa" id="f2" src="assets/fa2.png" style="left:1360px;top:690px"><div class="fx" id="fx5"></div></div>
+<div id="s6" class="clip scene " data-start="21.8" data-duration="3.25" style="z-index:1"><div class="half L"><img id="h6a" class="hi L" src="assets/hanfei.jpg"></div><div class="half R"><img id="h6b" class="hi R" src="assets/buddha.jpg"></div><div class="seam" id="m6"></div><div class="dome" id="d6"></div><div class="fx" id="fx6"></div></div>
+<div id="s7" class="clip scene " data-start="25" data-duration="2.65" style="z-index:1"><div class="kbw"><img id="i7" class="kb" src="assets/jesus.jpg"></div><div class="rays w" id="r7"></div><div class="cross" id="x7"><i class="v"></i><i class="h"></i></div><div class="fx" id="fx7"></div></div>
+<div id="s8" class="clip scene " data-start="27.6" data-duration="2.45" style="z-index:1"><div class="kbw"><img id="i8" class="kb" src="assets/satan.jpg"></div><div class="tint" id="t8" style="background:radial-gradient(60% 70% at 50% 45%,rgba(255,40,10,.28),rgba(30,0,0,.5) 80%)"></div><div class="fx" id="fx8"></div></div>
+<div id="s9" class="clip scene " data-start="30" data-duration="2.05" style="z-index:1"><div class="half L"><img id="h9a" class="hi L" src="assets/jesus.jpg"></div><div class="half R"><img id="h9b" class="hi R" src="assets/satan_m.jpg"></div><div class="beam wb" id="b9a"></div><div class="beam rb" id="b9b"></div><div class="seam" id="m9"></div><div class="fx" id="fx9"></div></div>
+<div id="s10" class="clip scene " data-start="32" data-duration="3" style="z-index:1"><div id="pans"><div class="pan" id="p0" style="left:-40px"><img src="assets/zhuangzi.jpg" style="left:-550px"><b style="background:#4cd8ff"></b></div><div class="pan" id="p1" style="left:280px"><img src="assets/confucius.jpg" style="left:-850px"><b style="background:#4cff9a"></b></div><div class="pan" id="p2" style="left:600px"><img src="assets/buddha.jpg" style="left:-325px"><b style="background:#ffb030"></b></div><div class="pan" id="p3" style="left:920px"><img src="assets/hanfei.jpg" style="left:-595px"><b style="background:#9a7bff"></b></div><div class="pan" id="p4" style="left:1240px"><img src="assets/jesus.jpg" style="left:-565px"><b style="background:#fff3d6"></b></div><div class="pan" id="p5" style="left:1560px"><img src="assets/satan.jpg" style="left:-760px"><b style="background:#ff3018"></b></div></div><div class="fx" id="fx10"></div><div id="ttl"><div id="tt">萬道之爭</div><img id="ep" src="assets/ep.png"></div></div>
+<img class="clip sub" id="u0" src="assets/sub0.png" data-start="1.3" data-duration="3.3">
+<img class="clip sub" id="u1" src="assets/sub1.png" data-start="5.7" data-duration="2.6">
+<img class="clip sub" id="u2" src="assets/sub2.png" data-start="9.0" data-duration="2.7">
+<img class="clip sub" id="u3" src="assets/sub3.png" data-start="15.6" data-duration="2.7">
+<img class="clip sub" id="u4" src="assets/sub4.png" data-start="19.0" data-duration="2.7">
+<img class="clip sub" id="u5" src="assets/sub5.png" data-start="25.5" data-duration="2.0">
+<img class="clip sub" id="u6" src="assets/sub6.png" data-start="27.9" data-duration="2.05">
+</div>
+<audio id="mix" src="assets/mix.wav" data-start="0" data-duration="35" data-volume="1"></audio>
+<div class="vig" data-layout-allow-occlusion style="z-index:55"></div><div id="flash"></div><div id="black"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+let seed = 20261223; const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const $ = s => document.querySelector(s);
+// Ken Burns push-ins
+const kb = (id, t0, d, s0, s1, x0, x1, y0 = 0, y1 = -20) => tl.fromTo(id, { scale: s0, x: x0, y: y0 }, { scale: s1, x: x1, y: y1, duration: d, ease: 'sine.inOut' }, t0);
+// drifting glowing motes
+function motes(host, t0, d, n, col, vx, vy, size = 5) {
+  const h = $(host);
+  for (let i = 0; i < n; i++) {
+    const e = document.createElement('i'); const z = .4 + rnd(); const s = size * z;
+    e.style.cssText = `width:${s}px;height:${s}px;background:${col};box-shadow:0 0 ${8 * z}px ${3 * z}px ${col}`;
+    h.appendChild(e);
+    const x = rnd() * 2000 - 40, y = rnd() * 1160 - 40;
+    tl.fromTo(e, { x, y, opacity: 0 }, { x: x + vx * d * z, y: y + vy * d * z, duration: d, ease: 'none' }, t0);
+    const k = 3 + Math.floor(rnd() * 3), ph = rnd() * .5;
+    for (let j = 0; j < k; j++) tl.to(e, { opacity: j % 2 ? .25 : .55 + .45 * z, duration: d / k, ease: 'sine.inOut' }, t0 + ph * d / k + j * d / k);
+  }
+}
+// radial burst of sparks
+function burst(host, t0, n, col, cx = 960, cy = 520, sp = 900, life = 1.5) {
+  const h = $(host);
+  for (let i = 0; i < n; i++) {
+    const e = document.createElement('i'); const s = 3 + rnd() * 6; const a = rnd() * Math.PI * 2; const v = sp * (.2 + rnd() ** 1.5);
+    e.style.cssText = `width:${s}px;height:${s}px;background:${col};box-shadow:0 0 10px 4px ${col}`; h.appendChild(e);
+    tl.fromTo(e, { x: cx, y: cy, opacity: 1, scale: 1.4 }, { x: cx + Math.cos(a) * v, y: cy + Math.sin(a) * v * .75 + 90, opacity: 0, scale: .3, duration: life * (.6 + .4 * rnd()), ease: 'expo.out' }, t0);
+  }
+}
+function ring(host, t0, col, d = 1.1, cx = 960, cy = 520) {
+  const e = document.createElement('i'); e.style.cssText = `width:200px;height:150px;margin:-75px 0 0 -100px;background:transparent;border:8px solid ${col};box-shadow:0 0 30px 10px ${col},inset 0 0 30px 6px ${col}`;
+  $(host).appendChild(e);
+  tl.fromTo(e, { x: cx, y: cy, scale: .2, opacity: 1 }, { scale: 14, opacity: 0, duration: d, ease: 'expo.out' }, t0);
+}
+const flash = (t0, k = 1, d = .5) => { tl.set('#flash', { opacity: k }, t0); tl.to('#flash', { opacity: 0, duration: d, ease: 'power2.out' }, t0 + .001); };
+tl.set('#flash', { opacity: 0 }, 0);
+function shake(t0, d, amp) { const n = Math.round(d * 24); for (let i = 0; i < n; i++) { const f = 1 - i / n; tl.to('#stage', { x: (rnd() - .5) * 2 * amp * f, y: (rnd() - .5) * 2 * amp * f, duration: 1 / 24, ease: 'none' }, t0 + i / 24); } tl.to('#stage', { x: 0, y: 0, duration: .04 }, t0 + d); }
+// butterflies that flap (scaleX) while flying
+function flies(host, t0, d, n, x0, y0, x1, y1, spread) {
+  const h = $(host);
+  for (let i = 0; i < n; i++) {
+    const e = document.createElement('img'); e.src = 'assets/fly.png'; const s = 40 + rnd() * 70; e.style.cssText = `position:absolute;left:0;top:0;width:${s}px`; h.appendChild(e);
+    const st = t0 + rnd() * d * .5, dd = d - (st - t0); const ox = (rnd() - .5) * spread, oy = (rnd() - .5) * spread * .7;
+    tl.fromTo(e, { x: x0 + ox * .3, y: y0 + oy * .3, rotation: -20 + rnd() * 40, opacity: 0 }, { x: x1 + ox, y: y1 + oy, rotation: -30 + rnd() * 60, opacity: 1, duration: dd, ease: 'sine.inOut' }, st);
+    const k = Math.floor(dd * 7); for (let j = 0; j < k; j++) tl.to(e, { scaleX: j % 2 ? 1 : .25, duration: 1 / 14, ease: 'sine.inOut' }, st + j / 7);
+  }
+}
+
+// --- 0–5 opening: the AI-generated islands clip, fade from black, flash out
+tl.fromTo('#op', { opacity: 0, scale: 1.0 }, { opacity: 1, duration: .7, ease: 'power1.out' }, 0);
+tl.to('#op', { scale: 1.08, duration: 5, ease: 'none' }, 0);
+motes('#s0', 0, 5.1, 50, 'rgba(255,240,210,.9)', 10, -40, 4);
+tl.to('#flash', { opacity: .95, duration: .2, ease: 'power2.in' }, 4.82); flash(5.02, .95, .55);
+// --- 5–8.4 Zhuangzi
+kb('#i1', 5, 3.45, 1.05, 1.32, -40, 60, 0, -60);
+tl.fromTo('#t1', { opacity: .4 }, { opacity: 1, duration: 1.7, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 5);
+motes('#fx1', 5, 3.45, 70, 'rgba(120,220,255,.95)', 40, -30);
+flies('#fx1', 5.2, 3.2, 22, 700, 700, 1600, 260, 420);
+// --- 8.4–11.8 Confucius
+kb('#i2', 8.4, 3.45, 1.04, 1.34, 40, -50, 0, -70);
+for (let j = 0; j < 5; j++) { tl.fromTo('#c' + j, { opacity: 0, y: 60, scale: .6 }, { opacity: 1, y: 0, scale: 1, duration: .5, ease: 'back.out(2)' }, 8.9 + j * .16); tl.to('#c' + j, { y: -18, duration: 1.2, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 9.5 + j * .1); }
+tl.fromTo('#t2', { opacity: .3 }, { opacity: 1, duration: 1.1, yoyo: true, repeat: 2, ease: 'sine.inOut' }, 8.4);
+motes('#fx2', 8.4, 3.45, 70, 'rgba(255,200,90,.95)', -25, -40);
+// --- 11.8–15 duel 1: Confucius vs Zhuangzi
+tl.fromTo('#h3a', { x: -500, scale: 1.12 }, { x: 0, scale: 1.0, duration: .55, ease: 'expo.out' }, 11.8);
+tl.fromTo('#h3b', { x: 500, scale: 1.12 }, { x: 0, scale: 1.0, duration: .55, ease: 'expo.out' }, 11.8);
+tl.to(['#h3a', '#h3b'], { scale: 1.08, duration: 2.6, ease: 'sine.in' }, 12.35);
+tl.fromTo('#m3', { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: .5, ease: 'power3.out' }, 12.1);
+tl.to('#m3', { opacity: 0, duration: .6 }, 13.2);
+flash(13.15, 1, .7); shake(13.15, .8, 22); ring('#fx3', 13.15, '#fff'); ring('#fx3', 13.3, '#4cd8ff', 1.2);
+burst('#fx3', 13.15, 130, '#ffcf6a', 960, 520, 1100); burst('#fx3', 13.15, 110, '#6fe0ff', 960, 520, 1000);
+flies('#fx3', 12.0, 1.2, 16, 1500, 520, 980, 520, 300);
+// --- 15–18.4 Buddha
+kb('#i4', 15, 3.45, 1.05, 1.36, 60, -10, 0, -80);
+tl.fromTo('#r4', { rotation: 0, opacity: 0 }, { rotation: 22, opacity: 1, duration: 3.45, ease: 'none' }, 15);
+for (let j = 0; j < 12; j++) { const e = document.createElement('img'); e.src = 'assets/lotus.png'; const s = 90 + rnd() * 120; e.style.cssText = `position:absolute;left:0;top:0;width:${s}px`; $('#fx4').appendChild(e); const x = 100 + rnd() * 1700, st = 15.2 + rnd() * 1.6;
+  tl.fromTo(e, { x, y: 1100, opacity: 0, rotation: -15 + rnd() * 30 }, { y: 200 + rnd() * 500, opacity: .95, rotation: -15 + rnd() * 30, duration: 2.4, ease: 'power2.out' }, st); }
+motes('#fx4', 15, 3.45, 80, 'rgba(255,205,100,.95)', 10, -45);
+// --- 18.4–21.8 Han Feizi
+kb('#i5', 18.4, 3.45, 1.04, 1.34, -50, 40, 0, -50);
+for (let j = 0; j < 3; j++) { const t = 19.0 + j * .45; tl.fromTo('#f' + j, { opacity: 0, scale: 2.6 }, { opacity: 1, scale: 1, duration: .22, ease: 'power4.in' }, t); shake(t + .22, .35, 10); }
+motes('#fx5', 18.4, 3.45, 60, 'rgba(255,90,30,.95)', 60, -70); motes('#fx5', 18.4, 3.45, 40, 'rgba(160,120,255,.9)', -40, -30);
+// --- 21.8–25 duel 2: Han Feizi vs Buddha
+tl.fromTo('#h6a', { x: -500 }, { x: 0, duration: .55, ease: 'expo.out' }, 21.8); tl.fromTo('#h6b', { x: 500 }, { x: 0, duration: .55, ease: 'expo.out' }, 21.8);
+tl.to(['#h6a', '#h6b'], { scale: 1.08, duration: 2.6, ease: 'sine.in' }, 22.35);
+tl.fromTo('#m6', { opacity: 0 }, { opacity: .9, duration: .4 }, 22.1); tl.to('#m6', { opacity: 0, duration: .5 }, 22.85);
+tl.fromTo('#d6', { scale: .2, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: 'back.out(1.6)' }, 22.3);
+tl.to('#d6', { scale: 1.06, duration: .12, yoyo: true, repeat: 3 }, 22.8); tl.to('#d6', { opacity: .55, duration: 1.4 }, 23.4);
+flash(22.8, .7, .6); shake(22.8, .7, 16); ring('#fx6', 22.8, '#ffd27a', 1.2, 1010, 520);
+burst('#fx6', 22.8, 160, '#ffd27a', 1010, 520, 1000); burst('#fx6', 22.85, 80, '#a98bff', 1010, 520, 700);
+motes('#fx6', 21.8, 3.25, 50, 'rgba(255,205,100,.9)', -10, -35);
+// --- 25–27.6 Jesus
+kb('#i7', 25, 2.65, 1.04, 1.3, -40, 50, 0, -60);
+tl.fromTo('#r7', { rotation: 0, opacity: 0 }, { rotation: -16, opacity: 1, duration: 2.65, ease: 'none' }, 25);
+tl.fromTo('#x7', { opacity: 0, scale: .6, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: .9, ease: 'power3.out' }, 25.5);
+motes('#fx7', 25, 2.65, 80, 'rgba(255,250,235,.95)', 15, -50);
+// --- 27.6–30 Satan
+kb('#i8', 27.6, 2.45, 1.05, 1.36, 40, -40, 0, -70);
+tl.fromTo('#t8', { opacity: .5 }, { opacity: 1, duration: .6, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 27.6);
+motes('#fx8', 27.6, 2.45, 120, 'rgba(255,70,20,.95)', 30, -160, 5);
+shake(28.3, .3, 6);
+// --- 30–32 duel 3: Jesus vs Satan
+tl.fromTo('#h9a', { x: -500 }, { x: 0, duration: .45, ease: 'expo.out' }, 30); tl.fromTo('#h9b', { x: 500 }, { x: 0, duration: .45, ease: 'expo.out' }, 30);
+tl.to(['#h9a', '#h9b'], { scale: 1.06, duration: 1.6, ease: 'sine.in' }, 30.45);
+tl.fromTo('#b9a', { scaleX: 0, opacity: 1 }, { scaleX: 1, duration: .5, ease: 'power3.in' }, 30.45);
+tl.fromTo('#b9b', { scaleX: 0, opacity: 1 }, { scaleX: 1, duration: .5, ease: 'power3.in' }, 30.45);
+tl.to(['#b9a', '#b9b'], { opacity: 0, duration: .8 }, 31.1);
+tl.fromTo('#m9', { opacity: 0 }, { opacity: .6, duration: .3 }, 30.3); tl.to('#m9', { opacity: 0, duration: .3 }, 30.9);
+flash(30.95, 1, .8); shake(30.95, 1.0, 26); ring('#fx9', 30.95, '#fff', 1.2); ring('#fx9', 31.1, '#ff4a1a', 1.2);
+burst('#fx9', 30.95, 160, '#fff', 960, 530, 1200); burst('#fx9', 30.95, 160, '#ff4a1a', 960, 530, 1100);
+// --- 32–35 finale
+for (let j = 0; j < 6; j++) tl.fromTo('#p' + j, { y: j % 2 ? 1100 : -1100 }, { y: 0, duration: .32, ease: 'expo.out' }, 32 + .06 * j);
+tl.to('#pans', { scale: 1.7, opacity: 0, duration: .32, ease: 'power3.in' }, 32.85);
+tl.to('#flash', { opacity: 1, duration: .22, ease: 'power2.in' }, 32.92); flash(33.14, 1, .7); shake(33.14, .6, 18);
+ring('#fx10', 33.14, '#ffc060', 1.0); burst('#fx10', 33.14, 220, '#ffc060', 960, 500, 1400, 1.8);
+motes('#fx10', 33.1, 1.9, 140, 'rgba(255,130,30,.95)', 20, -170, 5);
+tl.fromTo('#tt', { opacity: 0, scale: 1.45, scaleX: 1.8 }, { opacity: 1, scale: 1, scaleX: 1, duration: .6, ease: 'expo.out' }, 33.15);
+tl.to('#tt', { scale: 1.04, duration: 1.2, ease: 'none' }, 33.75);
+tl.fromTo('#ep', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .45, ease: 'power2.out' }, 33.6);
+tl.fromTo('#black', { opacity: 0 }, { opacity: 1, duration: .42, ease: 'power1.in' }, 34.55);
+// subtitles fade
+document.querySelectorAll('.sub').forEach(e => { const a = +e.dataset.start, d = +e.dataset.duration; tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: .22 }, a); tl.to(e, { opacity: 0, duration: .22 }, a + d - .22); });
+tl.set({}, {}, 35);
+window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl; tl.seek(0);
+</script>
+</body></html>
